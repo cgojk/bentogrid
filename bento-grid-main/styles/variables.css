@@ -1,0 +1,51 @@
+:root {
+    /* Cores */
+    --color-primary: hsl(256, 67%, 59%);        
+    --color-secondary: hsl(39, 100%, 71%);      
+    --color-tertiary: hsl(31, 66%, 93%);        
+    --color-light-purple: hsl(254, 88%, 90%);  
+    --color-white: hsl(0, 0%, 100%);           
+    --color-bg: #F5F5F5;      
+    --color-text:#393636;                  /* Texto */
+
+    /* Tipografia - Desktop */
+    --fs-h1-desktop: 4.75rem;      /* 76px */
+    --fs-h2-lg: 3.125rem;          /* 50px */
+    --fs-h2-md: 2.375rem;          /* 38px */
+    --fs-h2-sm: 2.5rem;            /* 40px */
+    --fs-body-lg: 1.4375rem;       /* 23px */
+
+    /* Tipografia - Mobile */
+    --fs-h1-mobile-xlg: 3.5rem;       /* 56px */
+    --fs-h1-mobile: 2.875rem;      /* 46px */
+    --fs-h2-mobile-lg: 2rem;       /* 32px */
+    --fs-h2-mobile-md: 1.75rem;    /* 28px */
+    --fs-h2-mobile-sm: 1.5rem;     /* 24px */
+    --fs-body-mobile: 1.125rem;    /* 18px */
+    --fs-body-mobile-sm: 1rem;     /* 16px */
+
+    /* Line Heights */
+    --lh-h1: 1;
+    --lh-h2-default: 1;
+    --lh-h2-tight: 1.04;
+    --lh-body: 1.1;
+    --lh-body-normal: 1;
+
+    /* Word spacing */
+    --spacing-xs: 0.5rem;        /* 8px */
+    --spacing-sm: 1rem;          /* 16px */
+    --spacing-md: 1.5625rem;     /* 25px */
+    --spacing-lg: 2rem;          /* 32px */
+    --spacing-xl: 2.5rem;        /* 40px */
+    --spacing-2xl: 3.25rem;      /* 52px */
+    --spacing-3xl: 4rem;         /* 64px */
+
+    /* Gaps & Paddings */
+    --gap-grid-desktop: 2rem;              /* 32px */
+    --gap-card-content: 1.5625rem;         /* 25px */
+
+    --padding-card-desktop: 1.5625rem;     /* 25px */
+    --padding-card-mobile: 1rem;           /* 16px */
+    --padding-container-desktop: 2rem;     /* 32px */
+    --padding-container-mobile: 1rem;      /* 16px */
+}

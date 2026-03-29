@@ -1,0 +1,117 @@
+@media screen and (min-width: 1024px) {
+ 
+
+
+
+  .container {
+    display: grid;
+    margin-top:2em;
+      grid-template-columns: repeat(4, 1fr);
+      /* align-items:start; */
+   /* grid-template-rows: repeat(4, minmax(0, 1fr));
+   grid-template-rows: 1.4fr 0.24fr 0.76fr 1.1fr; */
+   
+   
+    grid-template-areas:
+        "create_schedule social_media social_media schedule_socialmedia"
+        "create_schedule social_media social_media schedule_socialmedia"
+        "write_content   manage_accounts schedule  schedule_socialmedia"
+        "write_content faster_audience grow_followers grow_followers";
+    gap:1em;
+     
+min-height:100vh;
+       
+    
+}
+
+.container > div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.social_media {
+     grid-area: social_media; 
+     align-items: center;
+      overflow:hidden;
+      margin:0;
+
+
+  
+    }
+    .social_media h2{
+      color: var(--color-white);
+      font-size: var(--fs-h1-desktop);
+      line-height: var(--lh-h1);
+      text-align:center;
+      font-weight:500;
+     
+     
+    }
+.manage_accounts { 
+    grid-area: manage_accounts; 
+    align-items: center;
+    overflow: hidden;
+    margin:0;
+
+
+}
+.manage_accounts h2{
+  color: black;
+  
+  text-align:center;
+  font-weight:500;
+}
+.schedule { 
+    grid-area: schedule;
+    align-items: center;
+    overflow:hidden;
+    margin:0;
+ }
+.schedule_socialmedia {
+     grid-area: schedule_socialmedia; 
+     align-items: center;
+        overflow:hidden;
+        margin:0;
+    }
+.grow_followers { 
+    grid-area: grow_followers;
+    align-items: center;
+    overflow:hidden;
+    display:flex;
+   flex-direction:row;
+    margin:0;
+
+ }
+  .grow_followers img{
+    width:50%
+    
+ } 
+ 
+.faster_audience {
+     grid-area: faster_audience;
+     align-items: center;
+        overflow:hidden;
+        margin:0;
+}
+.create_schedule { 
+    grid-area: create_schedule; 
+    align-items: center;
+    overflow:hidden;
+    margin:0;
+}
+.write_content { 
+    grid-area: write_content;
+    align-items: center;
+    overflow:hidden;
+    margin:0;
+    
+}  
+
+.attribution {
+  text-align: center;
+  font-size: var(--fs-body-mobile-sm);
+  color: var(--color-text);
+  margin-top: 2em;
+
+}
+}
